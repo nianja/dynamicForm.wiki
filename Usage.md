@@ -9,6 +9,12 @@ This plugin has been specifically designed to be easy to use.
 
 # Structure
 `$(document).dynamicTemplate(action, key, value, options);`
+### Example
+
+    $(document).ready(function() {
+        $(document).dynamicTemplate('set', '#anchor', '#template')
+            .dynamicTemplate('init');
+    });
 
 # Actions
 Please note that all actions are case-sensetive.
