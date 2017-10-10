@@ -1,4 +1,6 @@
-# Instructions
+* ### ### # Instructions
+***
+
 This plugin has been specifically designed to be easy to use.
 
 1. Import jQuery, and then this plugin.
